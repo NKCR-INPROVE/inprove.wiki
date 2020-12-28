@@ -1,6 +1,6 @@
 # Nápověda k používání Integrovaného centrálního vyhledávací rozhraní INPROVE  
 
-1.) Úvodní strana  
+1) **Úvodní strana**  
 
 (![](https://user-images.githubusercontent.com/5946836/103207728-58496f00-48ff-11eb-9f29-1c2252199bc3.png)
 
@@ -8,6 +8,7 @@
 Vstupní stránka integrovaného centrálního vyhledávacího rozhraní INPROVE poskytuje základní informace o zapojených datových setech a nástrojích. Prostřednictvím symbolu v pravém horním rohu
 
 
+(![](https://user-images.githubusercontent.com/5946836/103208174-46b49700-4900-11eb-8867-a68ad44928be.png)
 
 je možné se přímo propojit do zdrojového systému. Vstupní stránka také obsahuje vyhledávací okno, kam se vpisují formou slova či kombinace slov požadované vyhledávací dotazy.
 
