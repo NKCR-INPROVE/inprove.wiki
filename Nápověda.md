@@ -43,23 +43,22 @@ K tomuto výsledku jsou následně připojena další data ze systémů, které 
 
 Výsledek vyhledávání je implicitně nastavený jako kompletní. Výstup lze zúžit po zatrhnutí tlačítka „Skrýt detail“.
 
-
-
+![06](https://user-images.githubusercontent.com/5946836/103208757-c2631380-4901-11eb-9f21-39ca4840433c.png)
 
 
 Toto tlačítko se následně změní do podoby „Zobrazit detail“, které zpětně rozbalí skryté hodnoty.
 
 
-Další možnosti zobrazení výsledků
+### Další možnosti zobrazení výsledků
 
 Vzhledem k faktu, že centrální vyhledávací rozhraní INPROVE aktivně komunikuje se zdrojovými databázemi prostřednictvím pokročilého API rozhraní, umožňuje dále používat filtry a facetové vyhledávání, které je použito v těchto zdrojových nástrojích. Po prokliknutí na Registr digitalizace
 
-
-
+![07](https://user-images.githubusercontent.com/5946836/103209003-3d2c2e80-4902-11eb-90e1-4f7d735065a6.png)
 
 
 se tak zobrazí informace o nativní digitální knihovně, stavu zpracování či vlastníku originálního dokumentu.
 
+![08](https://user-images.githubusercontent.com/5946836/103209075-75cc0800-4902-11eb-86b1-b6803443619e.png)
 
 
 Obdobná situace platí i u Registru odkyselování, kde si je možná data následně filtrovat dle vlastníka, druhu vazby, typu papíru či poškození vazby.
