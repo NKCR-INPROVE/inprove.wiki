@@ -1,0 +1,80 @@
+# Nápověda k používání Integrovaného centrálního vyhledávací rozhraní INPROVE  
+
+Úvodní strana
+
+
+Vstupní stránka integrovaného centrálního vyhledávacího rozhraní INPROVE poskytuje základní informace o zapojených datových setech a nástrojích. Prostřednictvím symbolu v pravém horním rohu
+
+
+
+je možné se přímo propojit do zdrojového systému. Vstupní stránka také obsahuje vyhledávací okno, kam se vpisují formou slova či kombinace slov požadované vyhledávací dotazy.
+
+
+
+
+
+Vyhledávání
+
+Vyhledávání kopíruje vyhledávací mechanismy využívané Registrem digitalizace:
+
+Nerozlišují se malá a velká písmena, ale rozlišují se písmena s diakritikou
+Po odeslání dotazu jsou vyhledána synonyma a proběhne tzv. lemmatizace (, tj. doplnění slovníkových tvarů daného slova)
+Výsledky jsou seřazeny podle míry shody (předřazeny jsou záznamy, kde je zadané slovo názvem, poté je-li slovo obsaženo v názvu, následuje vyhledání z ostatních údajů atd.)
+Úvodní strana
+Zobrazení výsledků
+
+Nativně se výsledky dotazu zobrazí seřazené podle relevance (tzn. podle míry shody hledaného výrazu a nabízených výsledků). Na levé straně rozhraní zobrazujícího výsledek dotazu je uveden počet výsledků ve zdrojových databázích. Výchozí členění dotazů je nastavené podle jejich pořadí, tzn. první je využit výsledek nacházející se ve Virtuální depozitní knihovně.
+
+
+
+
+
+
+K tomuto výsledku jsou následně připojena další data ze systémů, které mají pro daný vyhledávací dotaz adekvátní zpětnou vazbu. Barevný proužek po straně záznamu označuje počet výskytů daného záznamu napříč zdrojovými databázemi. Zeleným proužkem jsou označena data, která jsou dostupná ve Virtuální depozitní knihovně, tmavě modrým proužkem data dostupná v Registru digitalizace, červeným proužkem data dostupná v Registru odkyselování, žlutým proužkem v Databázi provenienčních znaků a konečně světle modrým proužkem v nástroji pro evidenci periodik (obsah této databáze se v současné době buduje a tento atribut tak nemají prakticky žádné dokumenty; data budou zveřejněna po kompletaci regionální mutace titulu, což je časově velmi náročná záležitost).
+
+
+
+
+
+
+Výsledek vyhledávání je implicitně nastavený jako kompletní. Výstup lze zúžit po zatrhnutí tlačítka „Skrýt detail“.
+
+
+
+
+
+Toto tlačítko se následně změní do podoby „Zobrazit detail“, které zpětně rozbalí skryté hodnoty.
+
+
+Další možnosti zobrazení výsledků
+
+Vzhledem k faktu, že centrální vyhledávací rozhraní INPROVE aktivně komunikuje se zdrojovými databázemi prostřednictvím pokročilého API rozhraní, umožňuje dále používat filtry a facetové vyhledávání, které je použito v těchto zdrojových nástrojích. Po prokliknutí na Registr digitalizace
+
+
+
+
+
+se tak zobrazí informace o nativní digitální knihovně, stavu zpracování či vlastníku originálního dokumentu.
+
+
+
+Obdobná situace platí i u Registru odkyselování, kde si je možná data následně filtrovat dle vlastníka, druhu vazby, typu papíru či poškození vazby.
+
+Všechny tyto filtry kopírují facetové vyhledávání u nativních systémů. Nelze přidávat žádná další pole, která se v původních nástrojích nevyskytují.
+
+V záhlaví systému si lze variabilně zobrazit ještě časovou osu s údaji o množství vydaných svazků v daném časové období.
+
+
+
+
+
+
+Propojení na další systémy
+Integrované centrální vyhledávací rozhraní INPROVE je v rámci výsledků vyhledávání napojeno i na další, jiné než zdrojové, knihovnické systémy – digitální knihovny Kramerius, záznamy v knihovním systému či originální metadata. Po rozkliknutí uvedených odkazů se otevře v další záložce příslušný systém – vždy na dotčeném dokumentu.
+
+
+
+Příklad přesměrování na digitální knihovnu Kramerius.
+
+
+
