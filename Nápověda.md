@@ -10,21 +10,23 @@ Vstupní stránka integrovaného centrálního vyhledávacího rozhraní INPROVE
 
 (![](https://user-images.githubusercontent.com/5946836/103208174-46b49700-4900-11eb-8867-a68ad44928be.png)
 
-je možné se přímo propojit do zdrojového systému. Vstupní stránka také obsahuje vyhledávací okno, kam se vpisují formou slova či kombinace slov požadované vyhledávací dotazy.
+je možné se přímo propojit do zdrojového systému. Vstupní stránka také obsahuje vyhledávací okno, kam se vpisují formou slova či kombinace slov požadované vyhledávací dotazy.  
+
+(![03](https://user-images.githubusercontent.com/5946836/103208262-7bc0e980-4900-11eb-96e3-5f8c9fa23837.png)
 
 
 
-
-
-Vyhledávání
+**Vyhledávání**
 
 Vyhledávání kopíruje vyhledávací mechanismy využívané Registrem digitalizace:
 
-Nerozlišují se malá a velká písmena, ale rozlišují se písmena s diakritikou
-Po odeslání dotazu jsou vyhledána synonyma a proběhne tzv. lemmatizace (, tj. doplnění slovníkových tvarů daného slova)
-Výsledky jsou seřazeny podle míry shody (předřazeny jsou záznamy, kde je zadané slovo názvem, poté je-li slovo obsaženo v názvu, následuje vyhledání z ostatních údajů atd.)
-Úvodní strana
-Zobrazení výsledků
+* Nerozlišují se malá a velká písmena, ale rozlišují se písmena s diakritikou
+* Po odeslání dotazu jsou vyhledána synonyma a proběhne tzv. lemmatizace (, tj. doplnění slovníkových tvarů daného slova)
+* Výsledky jsou seřazeny podle míry shody (předřazeny jsou záznamy, kde je zadané slovo názvem, poté je-li slovo obsaženo v názvu, následuje vyhledání z ostatních údajů atd.)  
+
+  2) **Úvodní strana**  
+
+**Zobrazení výsledků**  
 
 Nativně se výsledky dotazu zobrazí seřazené podle relevance (tzn. podle míry shody hledaného výrazu a nabízených výsledků). Na levé straně rozhraní zobrazujícího výsledek dotazu je uveden počet výsledků ve zdrojových databázích. Výchozí členění dotazů je nastavené podle jejich pořadí, tzn. první je využit výsledek nacházející se ve Virtuální depozitní knihovně.
 
