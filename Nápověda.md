@@ -2,17 +2,17 @@
 
 1) **Úvodní strana**  
 
-(![](https://user-images.githubusercontent.com/5946836/103207728-58496f00-48ff-11eb-9f29-1c2252199bc3.png)
+![](https://user-images.githubusercontent.com/5946836/103207728-58496f00-48ff-11eb-9f29-1c2252199bc3.png)
 
 
 Vstupní stránka integrovaného centrálního vyhledávacího rozhraní INPROVE poskytuje základní informace o zapojených datových setech a nástrojích. Prostřednictvím symbolu v pravém horním rohu
 
 
-(![](https://user-images.githubusercontent.com/5946836/103208174-46b49700-4900-11eb-8867-a68ad44928be.png)
+![](https://user-images.githubusercontent.com/5946836/103208174-46b49700-4900-11eb-8867-a68ad44928be.png)
 
 je možné se přímo propojit do zdrojového systému. Vstupní stránka také obsahuje vyhledávací okno, kam se vpisují formou slova či kombinace slov požadované vyhledávací dotazy.  
 
-(![03](https://user-images.githubusercontent.com/5946836/103208262-7bc0e980-4900-11eb-96e3-5f8c9fa23837.png)
+![03](https://user-images.githubusercontent.com/5946836/103208262-7bc0e980-4900-11eb-96e3-5f8c9fa23837.png)
 
 
 
@@ -28,17 +28,16 @@ Vyhledávání kopíruje vyhledávací mechanismy využívané Registrem digital
 
 **Zobrazení výsledků**  
 
-Nativně se výsledky dotazu zobrazí seřazené podle relevance (tzn. podle míry shody hledaného výrazu a nabízených výsledků). Na levé straně rozhraní zobrazujícího výsledek dotazu je uveden počet výsledků ve zdrojových databázích. Výchozí členění dotazů je nastavené podle jejich pořadí, tzn. první je využit výsledek nacházející se ve Virtuální depozitní knihovně.
+Nativně se výsledky dotazu zobrazí **seřazené podle relevance** (tzn. podle míry shody hledaného výrazu a nabízených výsledků). Na levé straně rozhraní zobrazujícího výsledek dotazu je uveden počet výsledků ve zdrojových databázích. Výchozí členění dotazů je nastavené podle jejich pořadí, tzn. první je využit výsledek nacházející se ve Virtuální depozitní knihovně.
 
 
-
+![04](https://user-images.githubusercontent.com/5946836/103208530-246f4900-4901-11eb-9aa0-7263d7a4871b.png)
 
 
 
 K tomuto výsledku jsou následně připojena další data ze systémů, které mají pro daný vyhledávací dotaz adekvátní zpětnou vazbu. Barevný proužek po straně záznamu označuje počet výskytů daného záznamu napříč zdrojovými databázemi. Zeleným proužkem jsou označena data, která jsou dostupná ve Virtuální depozitní knihovně, tmavě modrým proužkem data dostupná v Registru digitalizace, červeným proužkem data dostupná v Registru odkyselování, žlutým proužkem v Databázi provenienčních znaků a konečně světle modrým proužkem v nástroji pro evidenci periodik (obsah této databáze se v současné době buduje a tento atribut tak nemají prakticky žádné dokumenty; data budou zveřejněna po kompletaci regionální mutace titulu, což je časově velmi náročná záležitost).
 
-
-
+![05](https://user-images.githubusercontent.com/5946836/103208673-8d56c100-4901-11eb-941b-528b7ede6215.png)
 
 
 
