@@ -33,8 +33,6 @@ Nativně se výsledky dotazu zobrazí **seřazené podle relevance** (tzn. podle
 
 ![04](https://user-images.githubusercontent.com/5946836/103208530-246f4900-4901-11eb-9aa0-7263d7a4871b.png)
 
-
-
 K tomuto výsledku jsou následně připojena další data ze systémů, které mají pro daný vyhledávací dotaz adekvátní zpětnou vazbu. Barevný proužek po straně záznamu označuje počet výskytů daného záznamu napříč zdrojovými databázemi. Zeleným proužkem jsou označena data, která jsou dostupná ve Virtuální depozitní knihovně, tmavě modrým proužkem data dostupná v Registru digitalizace, červeným proužkem data dostupná v Registru odkyselování, žlutým proužkem v Databázi provenienčních znaků a konečně světle modrým proužkem v nástroji pro evidenci periodik (obsah této databáze se v současné době buduje a tento atribut tak nemají prakticky žádné dokumenty; data budou zveřejněna po kompletaci regionální mutace titulu, což je časově velmi náročná záležitost).
 
 ![05](https://user-images.githubusercontent.com/5946836/103208673-8d56c100-4901-11eb-941b-528b7ede6215.png)
@@ -68,16 +66,18 @@ Všechny tyto filtry kopírují facetové vyhledávání u nativních systémů.
 V záhlaví systému si lze variabilně zobrazit ještě časovou osu s údaji o množství vydaných svazků v daném časové období.
 
 
+![09](https://user-images.githubusercontent.com/5946836/103209361-3d78f980-4903-11eb-9aab-d44a7f17beb9.png)
+![10](https://user-images.githubusercontent.com/5946836/103209445-6ac5a780-4903-11eb-8355-ef09601e0eb6.png)
 
 
-
-
-Propojení na další systémy
+  3) **Propojení na další systémy**
 Integrované centrální vyhledávací rozhraní INPROVE je v rámci výsledků vyhledávání napojeno i na další, jiné než zdrojové, knihovnické systémy – digitální knihovny Kramerius, záznamy v knihovním systému či originální metadata. Po rozkliknutí uvedených odkazů se otevře v další záložce příslušný systém – vždy na dotčeném dokumentu.
 
+![11](https://user-images.githubusercontent.com/5946836/103209519-9c3e7300-4903-11eb-8020-c1ff293c7194.png)
 
+Příklad přesměrování na digitální knihovnu Kramerius.  
+![12](https://user-images.githubusercontent.com/5946836/103209520-9cd70980-4903-11eb-832d-da6010f723d6.png)
 
-Příklad přesměrování na digitální knihovnu Kramerius.
 
 
 
